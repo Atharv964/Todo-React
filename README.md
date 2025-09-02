@@ -1,12 +1,37 @@
-# React + Vite
+# 📝 React Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **To-Do List App** built with **React + Vite**.  
+This app allows users to add tasks, mark them as completed, and delete tasks easily.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- ➕ Add new tasks  
+- ✅ Mark tasks as completed  
+- ❌ Delete tasks  
+- 🎨 Clean and responsive UI  
+- ⚡ Built with **React + Vite** for fast development  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+- **React** (UI library)  
+- **Vite** (fast build tool)  
+- **CSS** (for styling)  
+
+---
+
+## 📂 Project Structure
+src/
+│── components/
+│ ├── Todo.jsx
+│ ├── TodoItems.jsx
+│── CSS/
+│ ├── Todo.css
+│ ├── TodoItems.css
+│── Assets/
+│ ├── tick.png
+│ ├── not_tick.png
+│ ├── cross.png
+│── main.jsx
+│── App.jsx
